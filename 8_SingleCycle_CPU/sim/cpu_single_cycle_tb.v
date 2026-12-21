@@ -41,9 +41,8 @@ module cpu_single_cycle_tb;
 
         // Cycle 4: OR R6 and R5, store in R0
         // Format: [15:11]unused, [10:8]rd=0, [7:5]rs2=5, [4:2]rs1=6, [1:0]op=3
-        // Binary: 00000_000_101_110_11 = 16'h005B
-        #10 instruction = 16'h005B;
-
+        // Binary: 00000_000_101_110_11 = 16'h00BB
+        #10 instruction = 16'h00BB;
         #30 $finish;
     end
 endmodule

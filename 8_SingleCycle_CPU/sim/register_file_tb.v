@@ -5,8 +5,17 @@ reg [2:0] write_addr;
 reg [7:0] write_data;
 wire [7:0] read_data1,read_data2 ;
 
-register_file test (.clk(clk),.rst(rst),.reg_write(reg_write),.rs1_addr(rs1_addr),
-.rs2_addr(rs2_addr),.write_addr(write_addr),.write_data(write_data),.read_data1(read_data1),.read_data2(read_data2));
+register_file test (
+.clk(clk),
+.rst(rst),
+.reg_write(reg_write),
+.rs1_addr(rs1_addr),
+.rs2_addr(rs2_addr),
+.write_addr(write_addr),
+.write_data(write_data),
+.read_data1(read_data1),
+.read_data2(read_data2)
+);
 
 always #5 clk = ~clk;
 
