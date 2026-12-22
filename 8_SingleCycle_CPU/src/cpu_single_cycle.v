@@ -62,7 +62,7 @@ alu alu_inst (
 );
 
 instruction_memory mem_inst (
-    .addr(pc_out),
+    .addr(current_pc),
     .instruction(instruction)
 );
 endmodule
