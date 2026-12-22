@@ -1,6 +1,6 @@
 module cpu_single_cycle(
     input clk,rst,
-    input [15:0] instruction,
+    output [15:0] instruction,
     output [7:0] alu_out
 );
 // internal wires 
@@ -59,5 +59,10 @@ alu alu_inst (
     .opcode(alu_control_sig),
     .result(alu_result_sig),
     .zero(alu_zero_sig)
+);
+
+instruction_memory mem_inst (
+    .addr(pc_out),
+    .instruction(instruction)
 );
 endmodule
