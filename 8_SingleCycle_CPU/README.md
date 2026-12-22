@@ -30,6 +30,8 @@ A bespoke testbench (`cpu_single_cycle_tb.v`) verifies the datapath by:
 - Feeding 16-bit instruction opcodes directly into the datapath.
 - Validating zero-delay combinational logic updates and cycle-accurate execution for `ADD` and `SUB` loops.
 
+![Singlecyclecpu-Waveform](single_cycle_cpu_waveformtest1.png)
+
 ## Next Steps (Roadmap)
 - [ ] Integrate Data Memory module to support `LOAD` and `STORE` instructions.
 - [ ] Implement branch logic for the `JUMP` instruction.
