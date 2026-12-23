@@ -6,7 +6,7 @@
 A structural 8-bit single-cycle CPU built from scratch in Verilog HDL. It fetches 16-bit instructions from an on-chip ROM, decodes them in a combinational control unit, and executes arithmetic, logic, immediate, and memory instructions in one clock cycle each.
 
 ## Architecture Datapath
-![CPU Datapath Diagram](singlecycple_cpu_datapath.png)
+![CPU Datapath Diagram](cpu_datapath.png)
 
 ## Hardware Modules
 | Module | File | Description |
