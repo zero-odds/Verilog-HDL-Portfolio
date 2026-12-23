@@ -25,6 +25,6 @@ module cpu_rom_fetch_tb;
         uut.reg_inst.registers[5] = 8'hF3; // 1111 0011
         uut.reg_inst.registers[6] = 8'h3C; // 0011 1100 */
 
-        #50 $finish;
+        #90 $finish;
     end
 endmodule
